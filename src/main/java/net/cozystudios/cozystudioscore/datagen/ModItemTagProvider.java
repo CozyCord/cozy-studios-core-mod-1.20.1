@@ -27,7 +27,7 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
 
         getOrCreateTagBuilder(ItemTags.MUSIC_DISCS)
                 .add(
-                        key(ModItems.AT_ORIGINAL_SOUNDTRACK_MUSIC_DISC),
+                        key(ModItems.ROOTED_ORIGINAL_SOUNDTRACK_MUSIC_DISC),
                         key(ModItems.DAYSPRING_MUSIC_DISC),
                         key(ModItems.WINDSWEPT_MUSIC_DISC),
                         key(ModItems.HOMEWARD_MUSIC_DISC),
@@ -37,7 +37,7 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
         getOrCreateTagBuilder(ItemTags.CREEPER_DROP_MUSIC_DISCS)
                 .add(
                         key(ModItems.DAYSPRING_MUSIC_DISC),
-                        key(ModItems.AT_ORIGINAL_SOUNDTRACK_MUSIC_DISC),
+                        key(ModItems.ROOTED_ORIGINAL_SOUNDTRACK_MUSIC_DISC),
                         key(ModItems.WINDSWEPT_MUSIC_DISC),
                         key(ModItems.HOMEWARD_MUSIC_DISC),
                         key(ModItems.FUNNY_LOOKING_GUMMY_MUSIC_DISC)

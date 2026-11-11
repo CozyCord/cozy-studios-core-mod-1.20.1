@@ -5,10 +5,10 @@
             "cozystudioscore:golden_leaf_use"
         ]
     },
-    "at_original_soundtrack": {
+    "rooted_original_soundtrack": {
         "sounds": [
             {
-                "name": "cozystudioscore:at_original_soundtrack",
+                "name": "cozystudioscore:rooted_original_soundtrack",
                 "stream": true
             }
         ]

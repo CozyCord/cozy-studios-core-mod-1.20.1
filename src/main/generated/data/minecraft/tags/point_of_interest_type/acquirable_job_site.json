@@ -4,6 +4,10 @@
     {
       "id": "cozystudioscore:saplingpoi",
       "required": false
+    },
+    {
+      "id": "cozystudioscore:brewmaster_poi",
+      "required": false
     }
   ]
 }

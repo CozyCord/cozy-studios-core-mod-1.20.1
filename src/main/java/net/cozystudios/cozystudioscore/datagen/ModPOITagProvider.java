@@ -20,6 +20,7 @@ public class ModPOITagProvider extends TagProvider<PointOfInterestType> {
     @Override
     protected void configure(RegistryWrapper.WrapperLookup lookup) {
         this.getOrCreateTagBuilder(PointOfInterestTypeTags.ACQUIRABLE_JOB_SITE)
-                .addOptional(new Identifier(CozyStudiosCore.MOD_ID, "saplingpoi"));
+                .addOptional(new Identifier(CozyStudiosCore.MOD_ID, "saplingpoi"))
+                .addOptional(new Identifier(CozyStudiosCore.MOD_ID, "brewmaster_poi"));
     }
 }

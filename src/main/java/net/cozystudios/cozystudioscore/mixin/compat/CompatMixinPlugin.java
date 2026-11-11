@@ -36,9 +36,16 @@ public class CompatMixinPlugin implements IMixinConfigPlugin {
             case "FurnaceMeleonFuelMixin"          -> loader.isModLoaded("perfectplushies");
             case "SpelunkerySpringWaterInfiniteMixin" -> loader.isModLoaded("spelunkery");
             case "SpelunkeryChiselVeinMiningMixin" -> loader.isModLoaded("spelunkery") && loader.isModLoaded("veinmining");
+            case "SpelunkeryObsidianChiselDurabilityMixin" -> loader.isModLoaded("spelunkery");
+            case "SpelunkerySpringWaterBucketRemainderMixin" -> loader.isModLoaded("spelunkery");
+            case "RightClickHarvestFlaxRedirectMixin" -> loader.isModLoaded("rightclickharvest") && loader.isModLoaded("supplementaries");
+            case "VeinMiningChiselAcceptanceMixin" -> loader.isModLoaded("spelunkery") && loader.isModLoaded("veinmining");
+            case "UniversalGravesTrinketsBackpackMixin" -> loader.isModLoaded("universal-graves") && loader.isModLoaded("sophisticatedbackpacks") && loader.isModLoaded("trinkets");
+            case "SophisticatedCraftingTransferMixin" -> loader.isModLoaded("sophisticatedcore") && loader.isModLoaded("jei");
             case "SophisticatedChestDoubleOnPlacedMixin" -> loader.isModLoaded("sophisticatedstorage");
             case "BrewstationBoozeFailSpawnMixin"  -> loader.isModLoaded("brewery");
             case "CreateTreeFertilizerFixMixin"    -> loader.isModLoaded("create");
+            case "CreateHarvesterBreweryHopsMixin" -> loader.isModLoaded("create") && loader.isModLoaded("brewery");
             case "CropBlockFertilizedMoistureMixin" -> loader.isModLoaded("farm_and_charm");
             case "RecipeManagerStripMixin"         -> loader.isModLoaded("farm_and_charm") || loader.isModLoaded("meadow");
             case "HerbalbrewsDrinkTooltipMixin"    -> loader.isModLoaded("herbalbrews");

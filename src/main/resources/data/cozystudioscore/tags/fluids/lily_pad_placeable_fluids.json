@@ -1,0 +1,557 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:water",
+      "required": true
+    },
+    {
+      "id": "minecraft:flowing_water",
+      "required": true
+    },
+    {
+      "id": "create:honey",
+      "required": false
+    },
+    {
+      "id": "create:flowing_honey",
+      "required": false
+    },
+    {
+      "id": "create:chocolate",
+      "required": false
+    },
+    {
+      "id": "create:flowing_chocolate",
+      "required": false
+    },
+    {
+      "id": "spelunkery:spring_water",
+      "required": false
+    },
+    {
+      "id": "spelunkery:flowing_spring_water",
+      "required": false
+    },
+    {
+      "id": "streamsreflowing:stream",
+      "required": false
+    },
+    {
+      "id": "streamsreflowing:flowing_stream",
+      "required": false
+    },
+    {
+      "id": "colored_water:red_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_red_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_red_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_red_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_red_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_red_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_red_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_red_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:green_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_green_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_green_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_green_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_green_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_green_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_green_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_green_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:cyan_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_cyan_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_cyan_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_cyan_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_cyan_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_cyan_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_cyan_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_cyan_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:magenta_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_magenta_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_magenta_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_magenta_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_magenta_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_magenta_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_magenta_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_magenta_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:orange_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_orange_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_orange_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_orange_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_orange_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_orange_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_orange_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_orange_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:yellow_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_yellow_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_yellow_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_yellow_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_yellow_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_yellow_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_yellow_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_yellow_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:lime_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_lime_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_lime_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_lime_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_lime_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_lime_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_lime_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_lime_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:black_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_black_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_black_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_black_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_black_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_black_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_black_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_black_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:brown_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_brown_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_brown_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_brown_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_brown_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_brown_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_brown_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_brown_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:white_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_white_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_white_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_white_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_white_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_white_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_white_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_white_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:light_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_light_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_light_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_light_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_light_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_light_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_light_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_light_gray_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:light_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_light_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_light_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_light_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_light_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_light_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_light_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_light_blue_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:pink_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_pink_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_pink_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_pink_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_pink_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_pink_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_pink_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_pink_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:purple_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_purple_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:condense_purple_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_condense_purple_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_purple_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_purple_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:luminous_condense_purple_water",
+      "required": false
+    },
+    {
+      "id": "colored_water:flowing_luminous_condense_purple_water",
+      "required": false
+    }
+  ]
+}

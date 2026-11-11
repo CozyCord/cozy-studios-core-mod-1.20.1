@@ -32,7 +32,7 @@ public class ModItemGroups {
                         entries.add(ModItems.FERNLING_SPAWN_EGG);
                         entries.add(ModItems.MYSTICAL_ELK_SPAWN_EGG);
                         entries.add(ModItems.MYSTICAL_TRADER_SPAWN_EGG);
-                        entries.add(ModItems.AT_ORIGINAL_SOUNDTRACK_MUSIC_DISC);
+                        entries.add(ModItems.ROOTED_ORIGINAL_SOUNDTRACK_MUSIC_DISC);
                         entries.add(ModItems.DAYSPRING_MUSIC_DISC);
                         entries.add(ModItems.HOMEWARD_MUSIC_DISC);
                         entries.add(ModItems.WINDSWEPT_MUSIC_DISC);

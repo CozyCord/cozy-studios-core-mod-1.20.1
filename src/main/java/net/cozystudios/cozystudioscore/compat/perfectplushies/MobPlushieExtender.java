@@ -32,6 +32,7 @@ public final class MobPlushieExtender {
         addGeo("lush_mushling_plushie",    Rarity.RARE);
         addGeo("crimson_mushling_plushie", Rarity.EPIC);
         addGeo("warped_mushling_plushie",  Rarity.EPIC);
+        addGeo("yui_plushie",              Rarity.RARE);
     }
 
     private static void addGeo(String name, Rarity rarity) {

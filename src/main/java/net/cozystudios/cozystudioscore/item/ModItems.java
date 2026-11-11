@@ -43,8 +43,8 @@ public class ModItems {
     public static final Item MYSTICAL_TRADER_SPAWN_EGG = registerItem("mystical_trader_spawn_egg",
             new SpawnEggItem(ModEntities.MYSTICAL_TRADER, 0x283420, 0xc39100, new FabricItemSettings()));
 
-    public static final Item AT_ORIGINAL_SOUNDTRACK_MUSIC_DISC = registerItem("at_original_soundtrack_music_disc",
-            new MusicDiscItem(9, ModSounds.AT_ORIGINAL_SOUNDTRACK, new FabricItemSettings().maxCount(1), 139));
+    public static final Item ROOTED_ORIGINAL_SOUNDTRACK_MUSIC_DISC = registerItem("rooted_original_soundtrack_music_disc",
+            new MusicDiscItem(9, ModSounds.ROOTED_ORIGINAL_SOUNDTRACK, new FabricItemSettings().maxCount(1), 139));
 
     public static final Item DAYSPRING_MUSIC_DISC = registerItem("dayspring_music_disc",
             new MusicDiscItem(9, ModSounds.DAYSPRING, new FabricItemSettings().maxCount(1), 270));

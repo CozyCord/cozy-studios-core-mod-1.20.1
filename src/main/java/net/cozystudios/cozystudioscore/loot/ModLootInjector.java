@@ -3,12 +3,16 @@ package net.cozystudios.cozystudioscore.loot;
 import net.cozystudios.cozystudioscore.item.ModItems;
 import net.fabricmc.fabric.api.loot.v2.LootTableEvents;
 import net.fabricmc.loader.api.FabricLoader;
+import net.minecraft.item.Item;
 import net.minecraft.loot.LootPool;
 import net.minecraft.loot.condition.RandomChanceLootCondition;
 import net.minecraft.loot.entry.ItemEntry;
 import net.minecraft.loot.entry.LootTableEntry;
+import net.minecraft.loot.entry.TagEntry;
 import net.minecraft.loot.provider.number.ConstantLootNumberProvider;
 import net.minecraft.registry.Registries;
+import net.minecraft.registry.RegistryKeys;
+import net.minecraft.registry.tag.TagKey;
 import net.minecraft.util.Identifier;
 
 import java.util.Map;
@@ -78,6 +82,24 @@ public class ModLootInjector {
             Map.entry(new Identifier("farmersdelight", "chests/fd_village_taiga_house"),        0.08f)
     );
 
+    private static final Set<String> VILLAGE_CHEST_PATH_PREFIXES = Set.of(
+            "chests/village/",
+            "chests/fd_village_",
+            "chests/rs_village_"
+    );
+
+    private static final Set<Identifier> PLUSHIE_BLACKLIST = Set.of(
+            new Identifier("minecraft", "chests/jungle_temple_dispenser")
+    );
+
+    private static final TagKey<Item> VILLAGE_PLUSHIES_TAG = TagKey.of(
+            RegistryKeys.ITEM, new Identifier("perfectplushieapi", "village_plushies"));
+    private static final TagKey<Item> TREASURE_PLUSHIES_TAG = TagKey.of(
+            RegistryKeys.ITEM, new Identifier("perfectplushieapi", "treasure_plushies"));
+
+    private static final float PLUSHIE_VILLAGE_CHANCE  = 0.04f;
+    private static final float PLUSHIE_TREASURE_CHANCE = 0.08f;
+
     private static final Map<Identifier, Float> HEXALIA_ACCESSORY_INJECTIONS = Map.ofEntries(
             Map.entry(new Identifier("minecraft", "chests/simple_dungeon"),       0.15f),
             Map.entry(new Identifier("minecraft", "chests/abandoned_mineshaft"),  0.10f),
@@ -135,10 +157,27 @@ public class ModLootInjector {
                 LootPool.Builder musicDiscPool = LootPool.builder()
                         .rolls(ConstantLootNumberProvider.create(1))
                         .conditionally(RandomChanceLootCondition.builder(0.10f))
-                        .with(ItemEntry.builder(ModItems.AT_ORIGINAL_SOUNDTRACK_MUSIC_DISC).weight(1))
+                        .with(ItemEntry.builder(ModItems.ROOTED_ORIGINAL_SOUNDTRACK_MUSIC_DISC).weight(1))
                         .with(ItemEntry.builder(ModItems.DAYSPRING_MUSIC_DISC).weight(1));
 
                 tableBuilder.pool(musicDiscPool.build());
+            }
+
+            String path = id.getPath();
+            boolean isChestLike = (path.startsWith("chests/") || path.startsWith("trapped_chests/"));
+            if (isChestLike && !PLUSHIE_BLACKLIST.contains(id)
+                    && FabricLoader.getInstance().isModLoaded("perfectplushieapi")) {
+                boolean isVillage = VILLAGE_CHEST_PATH_PREFIXES.stream().anyMatch(path::startsWith)
+                        || path.startsWith("chests/village/")
+                        || path.startsWith("chests/villages/");
+                TagKey<Item> tag = isVillage ? VILLAGE_PLUSHIES_TAG : TREASURE_PLUSHIES_TAG;
+                float chance = isVillage ? PLUSHIE_VILLAGE_CHANCE : PLUSHIE_TREASURE_CHANCE;
+
+                LootPool.Builder plushiePool = LootPool.builder()
+                        .rolls(ConstantLootNumberProvider.create(1))
+                        .conditionally(RandomChanceLootCondition.builder(chance))
+                        .with(TagEntry.expandBuilder(tag));
+                tableBuilder.pool(plushiePool.build());
             }
         });
     }

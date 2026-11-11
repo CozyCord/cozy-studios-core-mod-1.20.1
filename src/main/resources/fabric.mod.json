@@ -37,8 +37,11 @@
   },
   "mixins": [
     "cozystudioscore.mixins.json",
-    "cozystudioscore.compat.mixins.json"
+    "cozystudioscore.compat.mixins.json",
+    "cozystudioscore.fluidlogging.mixins.json",
+    "cozystudioscore.watercompat.mixins.json"
   ],
+  "accessWidener": "cozystudioscore.accesswidener",
   "depends": {
     "fabricloader": ">=0.17.2",
     "minecraft": "~1.20.1",
