@@ -1,6 +1,5 @@
 package net.cozystudios.cozystudioscore;
 
-import me.shedaniel.autoconfig.AutoConfig;
 import net.cozystudios.cozystudioscore.block.ModBlocks;
 import net.cozystudios.cozystudioscore.block.entity.ModBlockEntities;
 import net.cozystudios.cozystudioscore.config.GeneralConfig;
@@ -17,17 +16,8 @@ import net.cozystudios.cozystudioscore.recipe.ModRecipeTypes;
 import net.cozystudios.cozystudioscore.sound.ModSounds;
 import net.cozystudios.cozystudioscore.world.ModTradersSpawner;
 import net.cozystudios.cozystudioscore.world.TranquilLanternSpawnBlocker;
-import net.cozystudios.cozystudioscore.fluidlogging.Fluidlogging;
-import net.cozystudios.cozystudioscore.fluidlogging.commands.SetFluidCommand;
-import net.cozystudios.cozystudioscore.fluidlogging.commands.arguments.FluidStateArgument;
-import net.cozystudios.cozystudioscore.fluidlogging.config.Config;
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.command.v2.ArgumentTypeRegistry;
-import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
-import net.fabricmc.fabric.api.resource.ResourceManagerHelper;
-import net.minecraft.command.argument.serialize.ConstantArgumentSerializer;
-import net.minecraft.resource.ResourceType;
 import net.minecraft.item.Item;
 import net.minecraft.registry.Registries;
 import org.slf4j.Logger;
@@ -77,21 +67,6 @@ public class CozyStudiosCore implements ModInitializer {
         net.cozystudios.cozystudioscore.compat.watercompat.ClutterGiantLilyPadPlacer.register();
         net.cozystudios.cozystudioscore.util.MeleonEasterEgg.register();
         net.cozystudios.cozystudioscore.compat.mcaccel.McAccelLogSuppressor.init();
-
-        Fluidlogging.Internal.initialize();
-        net.cozystudios.cozystudioscore.config.ModConfig.get().fluidloggingConfig.enableFluidPermeability =
-                net.cozystudios.cozystudioscore.fluidlogging.config.Config.isPermeabilityEnabledRaw();
-        ArgumentTypeRegistry.registerArgumentType(
-                Fluidlogging.id("fluid_state"),
-                FluidStateArgument.class,
-                ConstantArgumentSerializer.of(FluidStateArgument::fluid)
-        );
-        CommandRegistrationCallback.EVENT.register((dispatcher, buildContext, env) ->
-                SetFluidCommand.register(dispatcher, buildContext));
-        ServerLifecycleEvents.SERVER_STARTED.register(server -> Config.compile());
-        ServerLifecycleEvents.END_DATA_PACK_RELOAD.register((server, resourceManager, success) -> {
-            if (success) Config.compile();
-        });
 
         ServerLifecycleEvents.SERVER_STARTING.register(server -> {
             GeneralConfig config = GeneralConfig.get();

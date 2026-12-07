@@ -56,13 +56,6 @@ public class CozyStudiosCoreClient implements ClientModInitializer {
 
         net.cozystudios.cozystudioscore.compat.perfectplushies.MobPlushieTooltips.registerClient();
 
-        net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking.registerGlobalReceiver(
-                net.cozystudios.cozystudioscore.fluidlogging.network.ClientboundFluidUpdatePacket.PACKET_TYPE,
-                net.cozystudios.cozystudioscore.fluidlogging.network.ClientboundFluidUpdatePacket::apply);
-        net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking.registerGlobalReceiver(
-                net.cozystudios.cozystudioscore.fluidlogging.network.ClientboundSectionFluidsUpdatePacket.PACKET_TYPE,
-                net.cozystudios.cozystudioscore.fluidlogging.network.ClientboundSectionFluidsUpdatePacket::apply);
-
         if (FabricLoader.getInstance().isModLoaded("ftbquests")
                 && FabricLoader.getInstance().isModLoaded("jei")) {
             net.cozystudios.cozystudioscore.integration.ftbquests.FtbQuestsJeiCompat.init();

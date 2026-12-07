@@ -32,16 +32,8 @@ public class ModConfig extends PartitioningSerializer.GlobalData {
     @ConfigEntry.Gui.TransitiveObject
     AutoFtbModsConfig autoFtbModsConfig = new AutoFtbModsConfig();
 
-    @ConfigEntry.Category("fluidlogging")
-    @ConfigEntry.Gui.TransitiveObject
-    public FluidloggingUiConfig fluidloggingConfig = new FluidloggingUiConfig();
-
     public static void register() {
         AutoConfig.register(ModConfig.class, PartitioningSerializer.wrap(GsonConfigSerializer::new));
-        AutoConfig.getConfigHolder(ModConfig.class).registerSaveListener((holder, cfg) -> {
-            net.cozystudios.cozystudioscore.fluidlogging.config.Config.applyUiToggle(cfg.fluidloggingConfig.enableFluidPermeability);
-            return net.minecraft.util.ActionResult.PASS;
-        });
     }
 
     public static void reload() {
